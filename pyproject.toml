@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "my-reminder"
+version = "0.1.0"
+description = "A native Windows 11 desktop reminder and task alert application"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+    {name = "My Reminder Team"}
+]
+dependencies = [
+    "PySide6>=6.7.0,<6.9.0",
+    "APScheduler>=3.10.4,<4.0.0",
+    "platformdirs>=4.2.0",
+    "windows-toasts>=1.3.0; sys_platform == 'win32'"
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-qt>=4.4.0",
+    "pyinstaller>=6.5.0"
+]
+web = [
+    "streamlit>=1.32.0"
+]
+
+[project.scripts]
+my-reminder = "app.main:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_functions = ["test_*"]
+addopts = "-v"

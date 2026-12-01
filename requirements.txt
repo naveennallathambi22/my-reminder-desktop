@@ -1,0 +1,26 @@
+# ==========================================
+# My Reminder - Dependencies (Windows 11)
+# ==========================================
+
+# Core UI Framework (LGPLv3): Official Qt 6 bindings for native Windows 11 styling & system tray
+PySide6>=6.7.0,<6.9.0
+
+# Task Scheduler (MIT): Thread-safe background scheduler for recurring and one-shot alerts
+APScheduler>=3.10.4,<4.0.0
+
+# Platform Paths (MIT): Resolves Windows %LOCALAPPDATA% and %APPDATA% directories
+platformdirs>=4.2.0
+
+# Native Windows Notifications (MIT): Windows 11 WinRT toast notifications
+windows-toasts>=1.3.0; sys_platform == "win32"
+
+# Automated Testing (MIT / LGPL):
+pytest>=8.0.0
+pytest-qt>=4.4.0
+
+# Binary Packaging (GPLv2 with exception): Standalone Windows executable bundler
+pyinstaller>=6.5.0
+
+# Optional Web Dashboard (Apache 2.0 / BSD):
+streamlit>=1.35.0
+pandas>=2.2.0

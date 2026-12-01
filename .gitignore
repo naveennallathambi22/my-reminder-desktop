@@ -1,0 +1,92 @@
+
+# ==========================================
+# My Reminder - Git Ignore Configuration
+# Python + PySide6 Desktop Application
+# ==========================================
+
+# Virtual Environments
+.venv/
+.venv_new/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Python Cache Files
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# Distribution and Build
+build/
+dist/
+*.manifest
+*.egg-info/
+*.egg
+
+# Keep PyInstaller configuration
+!MyReminder.spec
+
+# Personal Reminder Database Files
+*.db
+*.sqlite
+*.sqlite3
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+
+# Logs
+logs/
+*.log
+
+# Sensitive Credentials
+.env
+.env.*
+secrets/
+*.secret
+*.key
+*.pem
+*.credentials
+
+# Testing and Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+.hypothesis/
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+
+# PyInstaller Temporary Files
+*.toc
+warn-*.txt
+xref-*.html
+
+# Installer Output
+Output/
+installer/Output/
+
+# Temporary and Backup Files
+*.bak
+*.tmp
+*.old
+*~
+app_backup/
+reminder app.zip
+
+# OS Files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Keep project documentation, source code,
+# assets, tests, scripts and installer scripts.
